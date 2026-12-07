@@ -1,0 +1,5 @@
+# SHA-256 checksums, version 1.0.0; verify with: sha256sum -c CHECKSUMS.sha256
+a6fc83b5a349c81b8a2cf57d5fbd8ff72ea8b2992b0fdce03ac782053a667c94  data/processed/pm25_respiratory_mortality_eu27_2015-2023.csv
+4d3f7819e431d7fd5e0a775e3db130379392bf39be2c61bf628e20ae47c95cb8  data/raw/20261207_eea-zenodo_station-annual_2015-2023.parquet
+fe9d4bdc4bdeb4449597822867dea01c831cfc17cab6f61bbb12fab57d9b1418  data/raw/20261207_eea-zenodo_station-metadata.parquet
+bf262b4f6c1124ebc400cfecff009e0527856eae1151ae211559357de5c21b6a  data/raw/20261207_eurostat_hlth-cd-asdr2_respiratory.json

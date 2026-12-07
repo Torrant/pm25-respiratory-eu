@@ -1,0 +1,99 @@
+Model: resp_death_rate_per_100k ~ pm25_mean_ugm3 + C(year)
+Country-year rows in table: 243
+Rows with both values (used): 154
+
+=== All years 2015-2023 ===
+                               OLS Regression Results                               
+====================================================================================
+Dep. Variable:     resp_death_rate_per_100k   R-squared:                       0.063
+Model:                                  OLS   Adj. R-squared:                  0.004
+Method:                       Least Squares   F-statistic:                     1.071
+Date:                      Mon, 07 Dec 2026   Prob (F-statistic):              0.388
+Time:                              15:36:24   Log-Likelihood:                -705.34
+No. Observations:                       154   AIC:                             1431.
+Df Residuals:                           144   BIC:                             1461.
+Df Model:                                 9                                         
+Covariance Type:                  nonrobust                                         
+===================================================================================
+                      coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+Intercept          62.5153      9.070      6.893      0.000      44.588      80.442
+C(year)[T.2016]    -2.6121      9.069     -0.288      0.774     -20.537      15.313
+C(year)[T.2017]     0.6814      9.226      0.074      0.941     -17.555      18.918
+C(year)[T.2018]     0.6592      8.931      0.074      0.941     -16.994      18.312
+C(year)[T.2019]     0.1512      8.981      0.017      0.987     -17.601      17.904
+C(year)[T.2020]    -5.1881      8.937     -0.581      0.562     -22.852      12.476
+C(year)[T.2021]    -8.6469      8.859     -0.976      0.331     -26.156       8.863
+C(year)[T.2022]    -2.1112      8.498     -0.248      0.804     -18.908      14.686
+C(year)[T.2023]     3.7125      8.343      0.445      0.657     -12.778      20.203
+pm25_mean_ugm3      1.1041      0.469      2.355      0.020       0.177       2.031
+==============================================================================
+Omnibus:                        6.012   Durbin-Watson:                   0.481
+Prob(Omnibus):                  0.049   Jarque-Bera (JB):                5.639
+Skew:                           0.454   Prob(JB):                       0.0596
+Kurtosis:                       3.236   Cond. No.                         133.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+=== Excluding 2020-2022 (COVID-19 period) ===
+                               OLS Regression Results                               
+====================================================================================
+Dep. Variable:     resp_death_rate_per_100k   R-squared:                       0.015
+Model:                                  OLS   Adj. R-squared:                 -0.049
+Method:                       Least Squares   F-statistic:                    0.2357
+Date:                      Mon, 07 Dec 2026   Prob (F-statistic):              0.964
+Time:                              15:36:24   Log-Likelihood:                -451.87
+No. Observations:                        99   AIC:                             917.7
+Df Residuals:                            92   BIC:                             935.9
+Df Model:                                 6                                         
+Covariance Type:                  nonrobust                                         
+===================================================================================
+                      coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+Intercept          69.6046      9.718      7.162      0.000      50.304      88.905
+C(year)[T.2016]    -2.6648      8.955     -0.298      0.767     -20.450      15.120
+C(year)[T.2017]     0.4395      9.111      0.048      0.962     -17.656      18.535
+C(year)[T.2018]     0.7272      8.819      0.082      0.934     -16.787      18.242
+C(year)[T.2019]    -0.9185      8.886     -0.103      0.918     -18.568      16.731
+C(year)[T.2023]     2.0237      8.287      0.244      0.808     -14.435      18.482
+pm25_mean_ugm3      0.5767      0.541      1.065      0.290      -0.498       1.652
+==============================================================================
+Omnibus:                        4.021   Durbin-Watson:                   0.571
+Prob(Omnibus):                  0.134   Jarque-Bera (JB):                2.389
+Skew:                           0.148   Prob(JB):                        0.303
+Kurtosis:                       2.298   Cond. No.                         93.7
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+=== Only 2020-2022 (COVID-19 period) ===
+                               OLS Regression Results                               
+====================================================================================
+Dep. Variable:     resp_death_rate_per_100k   R-squared:                       0.143
+Model:                                  OLS   Adj. R-squared:                  0.093
+Method:                       Least Squares   F-statistic:                     2.838
+Date:                      Mon, 07 Dec 2026   Prob (F-statistic):             0.0471
+Time:                              15:36:24   Log-Likelihood:                -251.60
+No. Observations:                        55   AIC:                             511.2
+Df Residuals:                            51   BIC:                             519.2
+Df Model:                                 3                                         
+Covariance Type:                  nonrobust                                         
+===================================================================================
+                      coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+Intercept          42.6767     10.955      3.896      0.000      20.683      64.670
+C(year)[T.2021]    -5.1835      8.429     -0.615      0.541     -22.106      11.739
+C(year)[T.2022]     1.9590      7.982      0.245      0.807     -14.066      17.984
+pm25_mean_ugm3      2.5383      0.903      2.811      0.007       0.726       4.351
+==============================================================================
+Omnibus:                        7.945   Durbin-Watson:                   1.132
+Prob(Omnibus):                  0.019   Jarque-Bera (JB):                7.678
+Skew:                           0.659   Prob(JB):                       0.0215
+Kurtosis:                       4.271   Cond. No.                         43.1
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
