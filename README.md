@@ -137,4 +137,4 @@ The script reads only `data/raw/` and overwrites `data/processed/`, `results/` a
 
 ## 11. How to cite
 
-Torres, A. (2026). Fine Particulate Matter and Respiratory Mortality across EU Member States, 2015–2023 (Version 1.0.0) [Data set and code]. TU Wien. DOI: assigned by the TU Wien Research Data repository on publication.
+Torres, A. (2026). Fine Particulate Matter and Respiratory Mortality across EU Member States, 2015–2023 (Version 1.0.0) [Data set and code]. TU Wien. DOI: https://doi.org/10.70124/8tnjw-k8w22
